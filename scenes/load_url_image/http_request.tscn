@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dxkhrpmwnut1"]
+
+[ext_resource type="Script" uid="uid://dsw22u0nr1nn0" path="res://http_request.gd" id="1_rwg4l"]
+
+[node name="HTTPRequest" type="HTTPRequest"]
+script = ExtResource("1_rwg4l")

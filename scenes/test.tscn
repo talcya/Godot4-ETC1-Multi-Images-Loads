@@ -1,0 +1,75 @@
+[gd_scene load_steps=14 format=3 uid="uid://b5xrnrkuhhp6x"]
+
+[ext_resource type="Texture2D" uid="uid://bu1tc85crnc4n" path="res://assets/Other/skies (3).png" id="1_ghpyy"]
+[ext_resource type="Texture2D" uid="uid://ltkcm33hjqw8" path="res://assets/balls/Ball_1.png" id="2_74lek"]
+[ext_resource type="Texture2D" uid="uid://ccaf6c3l7si0m" path="res://assets/balls/Ball_2.png" id="3_j5jx5"]
+[ext_resource type="Texture2D" uid="uid://yv82cq328vhc" path="res://assets/balls/my_image_11_variation_19.png" id="3_lpvoh"]
+[ext_resource type="Texture2D" uid="uid://b84vo181u4ski" path="res://assets/balls/balls_image_set_4_15.png" id="4_at5dv"]
+[ext_resource type="Texture2D" uid="uid://bbxly5pw1m6ob" path="res://assets/Other/bucket_set_1_1.png" id="6_at5dv"]
+[ext_resource type="Texture2D" uid="uid://duhf7g5umbcka" path="res://assets/Other/arrows_7.png" id="6_lpvoh"]
+[ext_resource type="Texture2D" uid="uid://cqsk1udnmo1xx" path="res://assets/Other/btn_set (4)_2.png" id="8_ajshl"]
+[ext_resource type="Texture2D" uid="uid://ctq4gxw0pk7od" path="res://assets/Other/final_image (9).png" id="8_jcd4p"]
+[ext_resource type="Texture2D" uid="uid://dxwpqr7kf170s" path="res://assets/Other/ai.png" id="9_ghpyy"]
+[ext_resource type="Texture2D" uid="uid://0ie0kqi3hv8t" path="res://assets/Other/hurdles_set1_16.png" id="10_ajshl"]
+[ext_resource type="Texture2D" uid="uid://c776lbo4otrts" path="res://assets/Other/hurdles_set2_4.png" id="11_ghpyy"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_44saj"]
+
+[node name="Test" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+visible = false
+scale = Vector2(0.833333, 0.603795)
+texture = ExtResource("1_ghpyy")
+centered = false
+
+[node name="Ball1" type="Sprite2D" parent="."]
+position = Vector2(775, 933)
+texture = ExtResource("2_74lek")
+
+[node name="Ball3" type="Sprite2D" parent="."]
+position = Vector2(222, 949)
+texture = ExtResource("3_j5jx5")
+
+[node name="BallsImageSet415" type="Sprite2D" parent="."]
+position = Vector2(1223, 926)
+texture = ExtResource("4_at5dv")
+
+[node name="Arrows7" type="Sprite2D" parent="."]
+position = Vector2(1022, 948)
+texture = ExtResource("6_lpvoh")
+
+[node name="BucketSet11" type="Sprite2D" parent="."]
+position = Vector2(1223, 934)
+texture = ExtResource("6_at5dv")
+
+[node name="Slingshot45" type="Sprite2D" parent="."]
+position = Vector2(486, 941)
+
+[node name="FinalImage(9)" type="Sprite2D" parent="."]
+position = Vector2(573, 946)
+texture = ExtResource("8_jcd4p")
+
+[node name="MyImage11Variation19" type="Sprite2D" parent="."]
+position = Vector2(578, 880)
+texture = ExtResource("3_lpvoh")
+
+[node name="BtnSet(4)2" type="Sprite2D" parent="."]
+position = Vector2(796, 673)
+texture = ExtResource("8_ajshl")
+
+[node name="Ai" type="Sprite2D" parent="."]
+position = Vector2(964, 673)
+texture = ExtResource("9_ghpyy")
+
+[node name="HurdlesSet2261" type="Sprite2D" parent="."]
+position = Vector2(1541, 676)
+texture = SubResource("CompressedTexture2D_44saj")
+
+[node name="HurdlesSet116" type="Sprite2D" parent="."]
+position = Vector2(1150, 461)
+texture = ExtResource("10_ajshl")
+
+[node name="HurdlesSet24" type="Sprite2D" parent="."]
+position = Vector2(1425, 359)
+texture = ExtResource("11_ghpyy")
